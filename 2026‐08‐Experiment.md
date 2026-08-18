@@ -45,4 +45,6 @@ THEN  I can see:
     where `oauth2ClientSecretSha256` is the hash256 of an empty string.
 
 - Running `gcloudpersonal iap oauth-brands list --project=proto-iap-oauth-2026-08-18` shows
-    API [iap.googleapis.com] not enabled on project [proto-iap-oauth-2026-08-18].
+    ```
+    ERROR: (gcloud.iap.oauth-brands.list) INVALID_ARGUMENT: Project must belong to an organization.
+    ```
