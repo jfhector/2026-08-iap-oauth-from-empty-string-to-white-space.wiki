@@ -29,6 +29,8 @@ THEN  I can see:
     <img width="800" alt="image" src="https://github.com/user-attachments/assets/b104364b-a51c-476f-a777-5aa76a554d2f" />
 
 - In GCP, the IAP page, things look good ...
+    <img width="800" alt="image" src="https://github.com/user-attachments/assets/891736a2-3d91-4f6a-b428-a0de02a2bde2" />
+
     ... Other than the fact that there are no services listed (unlike in our real prac-portal projects, where the prac-portal cloudrun instance is listed).
         - I think that's because I didn't set up a backend, and I think it's not needed for the purpose of this experiment.
 
