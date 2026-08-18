@@ -1,5 +1,7 @@
 GIVEN that I've enabled the IAP API in the GCP UI for for project `proto-iap-oauth-2026-08-18`
-    TODO
+    
+    <img width="1512" height="982" alt="image" src="https://github.com/user-attachments/assets/e71e8cb6-9c5f-4ee2-be4d-4782b224dbed" />
+
 AND GIVEN that I've successfully Terraform applied this:
 
 ```
