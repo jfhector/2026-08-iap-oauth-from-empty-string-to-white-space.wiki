@@ -23,10 +23,14 @@ resource "google_compute_backend_service" "default" {
 }
 ```
 
-I can see:
+THEN  I can see:
+
 - In GCP, on the proto-DATE backend service, IAP is enabled with default access policy
-    
-    <img width="800" alt="image" src="https://github.com/user-attachments/assets/4a7e2825-5eed-4927-9621-aa571e211a8e" />
+    <img width="800" alt="image" src="https://github.com/user-attachments/assets/b104364b-a51c-476f-a777-5aa76a554d2f" />
+
+- In GCP, the IAP page, things look good ...
+    ... Other than the fact that there are no services listed (unlike in our real prac-portal projects, where the prac-portal cloudrun instance is listed).
+        - I think that's because I didn't set up a backend, and I think it's not needed for the purpose of this experiment.
 
 - Running `gcloudpersonal compute backend-services describe proto-2026-08-18 --global --project proto-iap-oauth-2026-08-18 --format="yaml(iap)"` shows:
     ```
