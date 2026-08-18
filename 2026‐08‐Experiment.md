@@ -24,7 +24,7 @@ resource "google_compute_backend_service" "default" {
 ```
 
 I can see:
-- In GCP, IAP is enabled
+- In GCP, on the proto-DATE backend service, IAP is enabled with default access policy
     
     <img width="800" alt="image" src="https://github.com/user-attachments/assets/4a7e2825-5eed-4927-9621-aa571e211a8e" />
 
