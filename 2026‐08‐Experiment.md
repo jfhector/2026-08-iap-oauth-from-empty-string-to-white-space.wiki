@@ -1,1 +1,39 @@
-Welcome to the 2026-08-iap-oauth-from-empty-string-to-white-space wiki!
+After applying this:
+
+```
+resource "google_compute_backend_service" "default" {
+  name                  = "proto-2026-08-18"
+  project               = var.project_id
+  load_balancing_scheme = "EXTERNAL_MANAGED"
+  log_config {
+    enable      = true
+    sample_rate = 1.0
+  }
+  
+  #  No 'backend' subblock for the purpose of this prototype, as it's optional
+
+  iap {
+    enabled              = true
+    oauth2_client_id     = "" # Matching the values in US-Live as of 2026-08-18
+    oauth2_client_secret = ""
+  }
+}
+```
+
+I can see:
+- In GCP, IAP is enabled
+    
+    <img width="955" height="806" alt="image" src="https://github.com/user-attachments/assets/4a7e2825-5eed-4927-9621-aa571e211a8e" />
+
+- Running `gcloudpersonal compute backend-services describe proto-2026-08-18 --global --project proto-iap-oauth-2026-08-18 --format="yaml(iap)"` shows:
+    ```
+    iap:
+      enabled: true
+      oauth2ClientId: ''
+      oauth2ClientSecretSha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+    ```
+
+    where `oauth2ClientSecretSha256` is the hash256 of an empty string.
+
+- Running `gcloudpersonal iap oauth-brands list --project=proto-iap-oauth-2026-08-18` shows
+    API [iap.googleapis.com] not enabled on project [proto-iap-oauth-2026-08-18].
