@@ -1,4 +1,6 @@
-After applying this:
+GIVEN that I've enabled the IAP API in the GCP UI for for project `proto-iap-oauth-2026-08-18`
+    TODO
+AND GIVEN that I've successfully Terraform applied this:
 
 ```
 resource "google_compute_backend_service" "default" {
