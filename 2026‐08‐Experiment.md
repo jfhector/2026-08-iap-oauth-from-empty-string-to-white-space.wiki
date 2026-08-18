@@ -46,5 +46,7 @@ THEN  I can see:
 
 - Running `gcloudpersonal iap oauth-brands list --project=proto-iap-oauth-2026-08-18` shows
     ```
+    WARNING: This command is deprecated and will be non-functional after the IAP OAuth Admin APIs are turned down. Jan 19, 2026: Google will discontinue support for the IAP OAuth Admin APIs. New projects will not be able to use these APIs. March 19, 2026: The IAP OAuth Admin APIs will be permanently shut down. Access to this feature will no longer be available.
+
     ERROR: (gcloud.iap.oauth-brands.list) INVALID_ARGUMENT: Project must belong to an organization.
     ```
